@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Room Booking</title>
+  <link rel="stylesheet" href="mt-2assessment.css" />
+</head>
+<body>
+  <main class="page">
+    <form class="booking-card" action="#" method="post" novalidate>
+      <h1 class="form-title">Hotel Room Booking</h1>
+
+      <fieldset class="section">
+        <legend>Guest Details</legend>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="full-name">Full Name</label>
+            <input
+              id="full-name"
+              name="fullName"
+              type="text"
+              value="Anita Verma"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              value="anita@example.com"
+              required
+            />
+          </div>
+
+          <div class="field is-invalid">
+            <label for="pin-code">PIN Code</label>
+            <input
+              id="pin-code"
+              name="pinCode"
+              type="text"
+              inputmode="numeric"
+              pattern="\d{6}"
+              maxlength="6"
+              value="1100"
+              aria-describedby="pin-error"
+              required
+            />
+            <small id="pin-error" class="error-text">PIN code must have 6 digits</small>
+          </div>
+
+          <div class="field is-invalid">
+            <label for="guests">Number of Guests</label>
+            <input
+              id="guests"
+              name="guests"
+              type="number"
+              min="1"
+              max="6"
+              value="9"
+              aria-describedby="guests-error"
+              required
+            />
+            <small id="guests-error" class="error-text">Choose between 1 and 6 guests</small>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="section">
+        <legend>Stay Details</legend>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="checkin">Check-in Date</label>
+            <input
+              id="checkin"
+              name="checkin"
+              type="date"
+              value="2027-03-10"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="checkout">Check-out Date</label>
+            <input
+              id="checkout"
+              name="checkout"
+              type="date"
+              value="2027-03-12"
+              required
+            />
+          </div>
+
+          <div class="field field-span-2">
+            <label for="room-type">Room Type</label>
+            <select id="room-type" name="roomType" required>
+              <option value="" selected disabled>-- Select a room --</option>
+              <option value="standard">Standard Room</option>
+              <option value="deluxe">Deluxe Room</option>
+              <option value="suite">Executive Suite</option>
+              <option value="family">Family Room</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="actions">
+        <button type="submit" class="btn btn-primary">Book Now</button>
+        <button type="reset" class="btn btn-secondary">Reset</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
