@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeyCraft — Mechanical Keyboards &amp; Desk Setups</title>
+  <link rel="stylesheet" href="tech.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="#" class="logo">KEY<span>CRAFT</span></a>
+    <nav class="nav-links">
+      <a href="#products">Keyboards</a>
+      <a href="#products">Mice</a>
+      <a href="#products">Audio</a>
+      <a href="#compare">Specs</a>
+   
+    </nav>
+    <form class="search-box" action="#products">
+      <input type="text" placeholder="Search gear..." aria-label="Search products">
+    </form>
+  </header>
+
+  <main class="container">
+
+    <!-- Split Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">Series IV Launch</span>
+        <h1>Next-Gen Mechanical</h1>
+        <p>Hot-swappable, tri-mode wireless decks engineered with CNC aluminum and acoustic foam for your cleanest desk setup.</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn-primary">Explore Series</a>
+          <a href="#compare" class="btn-ghost">Compare Specs</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="glow-orb"></div>
+        <!-- Pure CSS Minimalist Keyboard Render -->
+        <div class="keyboard-render" aria-label="Mechanical Keyboard Preview">
+          <div class="key-row">
+            <span class="key accent"></span><span class="key"></span><span class="key"></span>
+            <span class="key"></span><span class="key"></span><span class="key"></span>
+            <span class="key"></span><span class="key"></span><span class="key wide"></span>
+          </div>
+          <div class="key-row">
+            <span class="key med"></span><span class="key"></span><span class="key"></span>
+            <span class="key"></span><span class="key"></span><span class="key"></span>
+            <span class="key"></span><span class="key"></span><span class="key med purple"></span>
+          </div>
+          <div class="key-row">
+            <span class="key wide"></span><span class="key"></span><span class="key"></span>
+            <span class="key"></span><span class="key"></span><span class="key"></span>
+            <span class="key"></span><span class="key wide"></span>
+          </div>
+          <div class="key-row">
+            <span class="key"></span><span class="key"></span><span class="key"></span>
+            <span class="key spacebar"></span>
+            <span class="key"></span><span class="key accent"></span><span class="key accent"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Pill Tabs -->
+    <section class="categories" id="products">
+      <span class="cat-label">Categories:</span>
+      <div class="pill-group">
+        <a href="#products" class="pill active">Keyboards</a>
+        <a href="#products" class="pill">Desk Mats</a>
+        <a href="#products" class="pill">Switches</a>
+        <a href="#products" class="pill">Audio</a>
+      </div>
+    </section>
+
+    <!-- 3-Column Product Cards -->
+    <section class="product-grid">
+
+      <!-- Card 1 -->
+      <article class="product-card">
+        <div class="card-visual visual-kb">
+          <span class="badge new">New</span>
+          <div class="mini-deck">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="category-tag">65% Wireless</span>
+            <span class="price">₹8,499</span>
+          </div>
+          <h3>Pro-65 Deck</h3>
+          <p>Gasket-mounted aluminum frame with PBT keycaps and south-facing RGB.</p>
+          <a href="#compare" class="card-link">View Specs &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="product-card">
+        <div class="card-visual visual-mouse">
+          <div class="mini-mouse"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="category-tag">Ultralight</span>
+            <span class="price">₹4,999</span>
+          </div>
+          <h3>Aero Mouse</h3>
+          <p>49g matte shell with optical switches and 8KHz wireless polling dongle.</p>
+          <a href="#compare" class="card-link">View Specs &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="product-card">
+        <div class="card-visual visual-mic">
+          <span class="badge sale">-20%</span>
+          <div class="mini-mic"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="category-tag">Studio Audio</span>
+            <span class="price">₹6,399 <s>₹7,999</s></span>
+          </div>
+          <h3>Studio Mic</h3>
+          <p>Cardioid USB-C condenser with built-in pop filter and tap-to-mute ring.</p>
+          <a href="#compare" class="card-link">View Specs &rarr;</a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Sleek Spec Comparison Table -->
+    <section class="spec-section" id="compare">
+      <div class="section-head">
+        <h2>Keyboard Spec Comparison</h2>
+        <p>Find the right layout, acoustics, and battery life for your desk.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Core-60</th>
+              <th class="highlight-col">Pro-65 Deck</th>
+              <th>Studio-75</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+
+              <td>Layout</td>
+              <td>60% Compact</td>
+              <td class="highlight-col">65% + Arrow Keys</td>
+              <td>75% + Rotary Knob</td>
+            </tr>
+            <tr>
+              <td>Mounting Style</td>
+              <td>Tray Mount</td>
+              <td class="highlight-col">Gasket Mount</td>
+              <td>Leaf-Spring Gasket</td>
+            </tr>
+            <tr>
+              <td>Hot-Swappable</td>
+              <td>Yes (5-Pin)</td>
+              <td class="highlight-col">Yes (5-Pin)</td>
+              <td>Yes (5-Pin)</td>
+            </tr>
+            <tr>
+              <td>Connectivity</td>
+              <td>USB-C / BT 5.1</td>
+              <td class="highlight-col">Tri-Mode (2.4GHz)</td>
+              <td>Tri-Mode (2.4GHz)</td>
+            </tr>
+            <tr>
+              <td>Battery Capacity</td>
+              <td>3000 mAh</td>
+              <td class="highlight-col">4000 mAh</td>
+              <td>5000 mAh</td>
+            </tr>
+            <tr>
+              <td>Price</td>
+              <td>₹5,999</td>
+              <td class="highlight-col price-accent">₹8,499</td>
+              <td>₹10,499</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p><strong>KEY<span>CRAFT</span></strong> &copy; 2026 — Minimalist Desk Hardware.</p>
+  </footer>
+
+</body>
+</html>
